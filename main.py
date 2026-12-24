@@ -5,9 +5,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Fry the egg onto a lacy Parmesan crisp: crackling salty edges, "
-    "molten yolk, tender white - one pan, two minutes, and a plain egg "
-    "tastes like the best part of a grilled cheese."
+    "Slide the egg onto hot buttered toast with a swipe of chili crisp "
+    "and a squeeze of lime: rich yolk, crunchy edges, bright heat - "
+    "one egg, suddenly brunch."
 )
 
 
@@ -21,7 +21,6 @@ def main() -> None:
     target = out_dir / "entry.txt"
     target.write_bytes(payload)
     target.chmod(0o644)
-    # Read back so a short or altered write fails loudly instead of silently.
     assert target.read_bytes() == payload
 
 
